@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Redirect www to non-www
+RewriteCond %{HTTP_HOST} ^www\.invisiblemsg\.com [NC]
+RewriteRule ^(.*)$ https://invisiblemsg.com/$1 [L,R=301]
+
+# Serve custom 404 page
+ErrorDocument 404 /404.html
